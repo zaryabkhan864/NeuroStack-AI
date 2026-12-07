@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { height: 100%; }
+body {
+  background:
+    radial-gradient(900px 500px at 85% -10%, rgba(91, 140, 255, 0.12), transparent 60%),
+    radial-gradient(700px 400px at -10% 110%, rgba(52, 211, 153, 0.08), transparent 60%),
+    #0b0f17;
+}
+::selection { background: rgba(91, 140, 255, 0.35); }
+.scroll-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: #263045; border-radius: 8px; }
